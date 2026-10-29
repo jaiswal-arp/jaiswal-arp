@@ -6,7 +6,7 @@ Data Engineer
 
 A data engineer with experience building scalable data pipelines and analytics datasets that power product, analytics, and machine learning workflows. I specialize in designing reliable ETL systems, optimizing large-scale data processing, and developing data infrastructure on cloud platforms like AWS. My work focuses on transforming complex data into analytics-ready datasets that enable teams to make better product and business decisions.
 
-🌍 I'm based in McKinney, TX, USA
+🌍 I'm based in San Francisco, CA, USA
 
 ✉️ You can contact me at arpitajaiswal9522@gmail.com
 
