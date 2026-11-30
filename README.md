@@ -1,3 +1,11 @@
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Arpita Jaiswal
+======================================================================================================================================
+
+Data Engineer
+---------------
+
+
+
 I'm a data and technology professional with over 6 years of experience across data engineering, product analytics, business intelligence, and machine learning.
 
 I build end-to-end data solutions — from ingestion and processing to analytics, reporting, and ML workflows. My work focuses on designing reliable data systems, optimizing infrastructure performance and costs, and making complex data accessible and actionable for business and engineering teams.
