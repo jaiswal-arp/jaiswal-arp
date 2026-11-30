@@ -1,20 +1,19 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Arpita Jaiswal
-======================================================================================================================================
+I'm a data and technology professional with over 6 years of experience across data engineering, product analytics, business intelligence, and machine learning.
 
-Data Engineer
----------------
+I build end-to-end data solutions — from ingestion and processing to analytics, reporting, and ML workflows. My work focuses on designing reliable data systems, optimizing infrastructure performance and costs, and making complex data accessible and actionable for business and engineering teams.
 
-A data engineer with experience building scalable data pipelines and analytics datasets that power product, analytics, and machine learning workflows. I specialize in designing reliable ETL systems, optimizing large-scale data processing, and developing data infrastructure on cloud platforms like AWS. My work focuses on transforming complex data into analytics-ready datasets that enable teams to make better product and business decisions.
+I'm particularly interested in solving problems at the intersection of data infrastructure, analytics, and AI.
 
-🌍 I'm based in San Francisco, CA, USA
+🌍 Based in San Francisco, CA, USA
 
-✉️ You can contact me at arpitajaiswal9522@gmail.com
+✉️ Reach me at arpitajaiswal9522@gmail.com
 
-🧠 Currently exploring advanced data processing and modern data stack tools to build more scalable and efficient data pipelines
+🧠 Currently exploring modern data architectures, AI-powered data systems, and workflow orchestration
 
-🤝 I'm open to collaborating on projects involving data engineering, analytics platforms, ETL pipelines, and scalable data systems
+🤝 Open to collaborating on data infrastructure, analytics, open-source, and applied AI projects
 
-⚡ I enjoy exploring new places and learning about history
+⚡ Outside of technology, I enjoy exploring new places and learning about history
+
 
 ### Skills
 
